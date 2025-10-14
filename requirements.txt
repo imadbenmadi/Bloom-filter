@@ -1,0 +1,21 @@
+# Core dependencies
+bitarray==2.9.2
+mmh3==4.1.0
+faker==22.6.0
+
+# API dependencies
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+pydantic==2.6.1
+
+# Optional: For performance monitoring
+psutil==5.9.8
+
+# Optional: For data visualization
+matplotlib==3.8.2
+numpy==1.26.3
+
+# Development dependencies
+pytest==8.0.0
+pytest-asyncio==0.23.4
+httpx==0.26.0
